@@ -1,0 +1,1885 @@
+{
+  "actualizado": "2026-12-15 17:57",
+  "max_live": 31,
+  "dias": [
+    {
+      "dia": "2026-12-15",
+      "n": 0,
+      "n_del_dia": 0,
+      "n_nuevo": 0,
+      "actualizado": "",
+      "colectores": {}
+    },
+    {
+      "dia": "2026-12-11",
+      "n": 0,
+      "n_del_dia": 0,
+      "n_nuevo": 0,
+      "actualizado": "",
+      "colectores": {}
+    },
+    {
+      "dia": "2026-12-03",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 0,
+      "actualizado": "2026-12-13 22:50",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-12-02",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-07 21:11",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 26,
+          "crudo": 26,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 27,
+          "crudo": 27,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-18",
+      "n": 3,
+      "n_del_dia": 3,
+      "n_nuevo": 3,
+      "actualizado": "2026-12-14 16:47",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 26,
+          "crudo": 26,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-17",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 0,
+      "actualizado": "2026-12-13 22:50",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-16",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-11-18 21:41",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 15,
+          "crudo": 15,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 19,
+          "crudo": 19,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 4,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-09",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-06",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-05",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-04",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-11-01",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 10:29",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-29",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 10:29",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-26",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 10:29",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-20",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-15",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-14",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-07",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-06",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-10-01",
+      "n": 2,
+      "n_del_dia": 2,
+      "n_nuevo": 2,
+      "actualizado": "2026-12-12 00:57",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 27,
+          "crudo": 27,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-09-30",
+      "n": 3,
+      "n_del_dia": 3,
+      "n_nuevo": 2,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-09-29",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-09-23",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-09-13",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-09-02",
+      "n": 2,
+      "n_del_dia": 2,
+      "n_nuevo": 2,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-09-01",
+      "n": 2,
+      "n_del_dia": 2,
+      "n_nuevo": 2,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-08-31",
+      "n": 5,
+      "n_del_dia": 5,
+      "n_nuevo": 4,
+      "actualizado": "2026-12-15 10:29",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-08-30",
+      "n": 6,
+      "n_del_dia": 6,
+      "n_nuevo": 4,
+      "actualizado": "2026-12-15 10:29",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-08-29",
+      "n": 5,
+      "n_del_dia": 5,
+      "n_nuevo": 4,
+      "actualizado": "2026-12-15 10:29",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-08-26",
+      "n": 2,
+      "n_del_dia": 2,
+      "n_nuevo": 2,
+      "actualizado": "2026-12-15 17:57",
+      "colectores": {
+        "oficial": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "gobpe": {
+          "n": 9,
+          "crudo": 9,
+          "error": "",
+          "ok": true
+        },
+        "medios": {
+          "n": 25,
+          "crudo": 25,
+          "error": "",
+          "ok": true
+        },
+        "gnews": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        },
+        "feeds": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "youtube": {
+          "n": 0,
+          "crudo": 5,
+          "error": "",
+          "ok": true
+        },
+        "gdelt": {
+          "n": 0,
+          "crudo": 0,
+          "error": "",
+          "ok": true
+        },
+        "bing": {
+          "n": 2,
+          "crudo": 2,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 29,
+          "crudo": 29,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 24,
+          "crudo": 24,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-08-19",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    }
+  ],
+  "archivo": [
+    {
+      "dia": "2026-08-16",
+      "n": 1,
+      "archivo": "2026-08-16.jsonl.gz",
+      "bytes": 394,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-31",
+      "n": 6,
+      "archivo": "2026-07-31.jsonl.gz",
+      "bytes": 932,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-21",
+      "n": 3,
+      "archivo": "2026-07-21.jsonl.gz",
+      "bytes": 2518,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-20",
+      "n": 3,
+      "archivo": "2026-07-20.jsonl.gz",
+      "bytes": 843,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-13",
+      "n": 3,
+      "archivo": "2026-07-13.jsonl.gz",
+      "bytes": 557,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-08",
+      "n": 5,
+      "archivo": "2026-07-08.jsonl.gz",
+      "bytes": 1105,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-04",
+      "n": 1,
+      "archivo": "2026-07-04.jsonl.gz",
+      "bytes": 304,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-03",
+      "n": 1,
+      "archivo": "2026-07-03.jsonl.gz",
+      "bytes": 379,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-07-01",
+      "n": 4,
+      "archivo": "2026-07-01.jsonl.gz",
+      "bytes": 1029,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-06-23",
+      "n": 2,
+      "archivo": "2026-06-23.jsonl.gz",
+      "bytes": 598,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-06-18",
+      "n": 2,
+      "archivo": "2026-06-18.jsonl.gz",
+      "bytes": 625,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-06-12",
+      "n": 4,
+      "archivo": "2026-06-12.jsonl.gz",
+      "bytes": 1722,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-06-04",
+      "n": 1,
+      "archivo": "2026-06-04.jsonl.gz",
+      "bytes": 472,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-06-01",
+      "n": 1,
+      "archivo": "2026-06-01.jsonl.gz",
+      "bytes": 539,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-05-18",
+      "n": 1,
+      "archivo": "2026-05-18.jsonl.gz",
+      "bytes": 304,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-05-15",
+      "n": 4,
+      "archivo": "2026-05-15.jsonl.gz",
+      "bytes": 1040,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-05-14",
+      "n": 1,
+      "archivo": "2026-05-14.jsonl.gz",
+      "bytes": 310,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-05-13",
+      "n": 1,
+      "archivo": "2026-05-13.jsonl.gz",
+      "bytes": 305,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-05-12",
+      "n": 8,
+      "archivo": "2026-05-12.jsonl.gz",
+      "bytes": 1680,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-05-07",
+      "n": 1,
+      "archivo": "2026-05-07.jsonl.gz",
+      "bytes": 465,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-05-05",
+      "n": 1,
+      "archivo": "2026-05-05.jsonl.gz",
+      "bytes": 1143,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-04-09",
+      "n": 1,
+      "archivo": "2026-04-09.jsonl.gz",
+      "bytes": 947,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-04-08",
+      "n": 7,
+      "archivo": "2026-04-08.jsonl.gz",
+      "bytes": 1658,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-04-07",
+      "n": 1,
+      "archivo": "2026-04-07.jsonl.gz",
+      "bytes": 526,
+      "archivado": "2026-12-11 16:34"
+    },
+    {
+      "dia": "2026-04-06",
+      "n": 2,
+      "archivo": "2026-04-06.jsonl.gz",
+      "bytes": 543,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-04-01",
+      "n": 2,
+      "archivo": "2026-04-01.jsonl.gz",
+      "bytes": 1490,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-03-27",
+      "n": 1,
+      "archivo": "2026-03-27.jsonl.gz",
+      "bytes": 395,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-03-23",
+      "n": 1,
+      "archivo": "2026-03-23.jsonl.gz",
+      "bytes": 973,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-03-20",
+      "n": 1,
+      "archivo": "2026-03-20.jsonl.gz",
+      "bytes": 427,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-03-18",
+      "n": 1,
+      "archivo": "2026-03-18.jsonl.gz",
+      "bytes": 452,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-03-16",
+      "n": 6,
+      "archivo": "2026-03-16.jsonl.gz",
+      "bytes": 1859,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-03-11",
+      "n": 1,
+      "archivo": "2026-03-11.jsonl.gz",
+      "bytes": 453,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-02-11",
+      "n": 3,
+      "archivo": "2026-02-11.jsonl.gz",
+      "bytes": 1058,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-01-30",
+      "n": 1,
+      "archivo": "2026-01-30.jsonl.gz",
+      "bytes": 393,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-01-27",
+      "n": 1,
+      "archivo": "2026-01-27.jsonl.gz",
+      "bytes": 441,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-01-21",
+      "n": 4,
+      "archivo": "2026-01-21.jsonl.gz",
+      "bytes": 1394,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-01-20",
+      "n": 1,
+      "archivo": "2026-01-20.jsonl.gz",
+      "bytes": 421,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-01-19",
+      "n": 2,
+      "archivo": "2026-01-19.jsonl.gz",
+      "bytes": 1022,
+      "archivado": "2026-12-15 17:57"
+    },
+    {
+      "dia": "2026-01-16",
+      "n": 1,
+      "archivo": "2026-01-16.jsonl.gz",
+      "bytes": 433,
+      "archivado": "2026-12-15 10:29"
+    },
+    {
+      "dia": "2026-01-01",
+      "n": 13,
+      "archivo": "2026-01-01.jsonl.gz",
+      "bytes": 2981,
+      "archivado": "2026-12-15 17:57"
+    }
+  ]
+}

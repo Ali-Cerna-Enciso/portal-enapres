@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/enapres-domain",
+    "crates/enapres-pack",
+    "crates/enapres-collector",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["ENAPRES Team"]
+license = "MIT"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "s"
+strip = true

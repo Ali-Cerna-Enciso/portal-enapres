@@ -1,0 +1,124 @@
+name: Radar Web ENAPRES (Rust Collector + GitHub Releases)
+
+on:
+  schedule:
+    # 4 veces al día: 07:00, 11:00, 15:00 y 19:00 hora Perú (UTC-5)
+    - cron: "0 12,16,20,0 * * *"
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: "Colectores específicos separados por coma (vacío = los 11 colectores)"
+        required: false
+        default: ""
+      archivar_mes:
+        description: "Forzar cierre mensual YYYY-MM y subir a GitHub Releases (vacío = auto día 1)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-web-enapres
+  cancel-in-progress: false
+
+jobs:
+  radar-web:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repositorio público de Radar Web
+        uses: actions/checkout@v4
+
+      - name: Instalar toolchain Rust estable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache de Cargo
+        uses: Swatinem/rust-cache@v2
+
+      - name: Restaurar estado acumulado de bases/radar_web desde el Release radar-latest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Si la consulta falla, la corrida se detiene: seguir sin estado previo
+          # sobreescribiría el Release con datos incompletos.
+          tags=$(gh release list --limit 200 --json tagName -q '.[].tagName')
+          assets=""
+          if grep -qx radar-latest <<<"$tags"; then
+            assets=$(gh release view radar-latest --json assets -q '.assets[].name')
+          fi
+          if grep -qx radar_estado.tar.gz <<<"$assets"; then
+            gh release download radar-latest -p radar_estado.tar.gz -D "$RUNNER_TEMP"
+            tar -xzf "$RUNNER_TEMP/radar_estado.tar.gz" -C bases/radar_web
+            echo "Estado restaurado desde radar_estado.tar.gz"
+          else
+            echo "ERROR: no se encontró radar_estado.tar.gz en el Release radar-latest." >&2
+            exit 1
+          fi
+
+      - name: Compilar enapres-collector y enapres-pack (--release)
+        run: |
+          cargo build --release -p enapres-collector -p enapres-pack
+
+      - name: Ejecutar los 11 colectores de Radar Web y fusionar en bases/radar_web
+        env:
+          SOLO_INPUT: ${{ github.event.inputs.solo }}
+        run: |
+          mkdir -p bases/radar_web/archivo
+          CMD="./target/release/enapres-collector recolectar \
+            --config bases/radar_web/monitoreo_cfg \
+            --salida bases/radar_web/archivo \
+            --actualizar-bases bases/radar_web"
+          if [ -n "$SOLO_INPUT" ]; then
+            CMD="$CMD --solo $SOLO_INPUT"
+          fi
+          eval "$CMD"
+
+      - name: Empaquetar SOLO los chunks de Radar Web
+        run: |
+          ./target/release/enapres-pack --root . --solo-radar
+
+      - name: Publicar chunks frescos en Release fijo `radar-latest` (consumido por Cloudflare _worker.js)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="radar-latest"
+          tar -czf "$RUNNER_TEMP/radar_estado.tar.gz" -C bases/radar_web \
+            menciones.json catalogo_pendientes.json archivo noticias
+          # El índice se sube al final: antes podría apuntar a un mes que todavía no está en el Release.
+          DATOS=$(ls web/data/radar_*.js | grep -v '/radar_noticias_idx\.js$')
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" $DATOS "$RUNNER_TEMP/radar_estado.tar.gz" --clobber
+          else
+            gh release create "$TAG" $DATOS "$RUNNER_TEMP/radar_estado.tar.gz" \
+              --title "Radar Web ENAPRES — Último corte" \
+              --notes "Paquetes actualizados automáticamente 4 veces al día por enapres-collector (Rust). Cero bloat en Git."
+          fi
+          gh release upload "$TAG" web/data/radar_noticias_idx.js --clobber
+
+      - name: Cierre mensual inmutable en GitHub Releases (día 1 de cada mes o manual)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MES_INPUT: ${{ github.event.inputs.archivar_mes }}
+        run: |
+          DIA_LIMA=$(TZ="America/Lima" date +%d)
+          MES_OBJ="$MES_INPUT"
+          if [ -z "$MES_OBJ" ] && [ "$DIA_LIMA" = "01" ]; then
+            MES_OBJ=$(TZ="America/Lima" date -d "yesterday" +%Y-%m)
+          fi
+          if [ -n "$MES_OBJ" ]; then
+            mkdir -p dist_releases
+            ARCH="dist_releases/radar_enapres_${MES_OBJ}.jsonl.gz"
+            ./target/release/enapres-collector archivar-mes \
+              --entrada bases/radar_web/archivo \
+              --mes "$MES_OBJ" \
+              --salida "$ARCH"
+            TAG="radar-${MES_OBJ}"
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              gh release upload "$TAG" "$ARCH" --clobber
+            else
+              gh release create "$TAG" "$ARCH" \
+                --title "Radar Web ENAPRES — Archivo ${MES_OBJ}" \
+                --notes "Archivo mensual inmutable generado automáticamente por enapres-collector."
+            fi
+          fi

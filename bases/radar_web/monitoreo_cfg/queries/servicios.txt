@@ -1,0 +1,22 @@
+# Google News / Bing — servicios básicos ENAPRES. Perú 2026.
+"corte de agua" Perú
+"corte de luz" Perú
+desagüe Perú
+aniego Perú
+Sedapal
+Sedalib
+apagón Perú
+"sin agua potable" Perú
+alcantarillado Perú
+Hidrandina
+"recolección de basura" Perú
+"relleno sanitario" Perú
+electrificación Perú
+"acceso al agua" Perú
+"agua y saneamiento" Perú
+"Índice de Progreso Social" agua Perú
+"indicadores de servicios básicos" Perú
+"cobertura de agua" Perú
+"acceso a servicios básicos" Perú
+"indicador" "agua y saneamiento" Perú
+"acceso al agua" site:facebook.com

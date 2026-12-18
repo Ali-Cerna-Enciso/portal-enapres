@@ -1,0 +1,936 @@
+[
+ {
+  "id": "bol-01",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°4 (feb–jul 2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/10563510/8556475-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-febrero-julio-2026.pdf?v=1788466861",
+  "fecha": "2026-09-03",
+  "periodo": "feb–jul 2026",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-02",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°2 (set–feb 2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/9895443/8077235-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-setiembre-2025-febrero-2026.pdf?v=1777571026",
+  "fecha": "2026-04-30",
+  "periodo": "set–feb 2026",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-03",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°1 (jul–dic 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/9524545/7796658-01-informe-tecnico-estadisticas-de-seguridad-ciudadana-julio-diciembre-2025.pdf?v=1772218260",
+  "fecha": "2026-02-27",
+  "periodo": "jul–dic 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-04",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°10 (jun–nov 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/9207026/7558020-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-junio-noviembre-2025.pdf?v=1766769276",
+  "fecha": "2025-12-26",
+  "periodo": "jun–nov 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-05",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°8 (abr–set 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/8940404/7362123-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-abril-setiembre-2025%282%29.pdf?v=1766765248",
+  "fecha": "2025-11-03",
+  "periodo": "abr–set 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "pub-03",
+  "tema": "Seguridad ciudadana",
+  "tipo": "publicacion",
+  "titulo": "Victimización en el Perú (2025)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/7938429-victimizacion-en-el-peru-2025",
+  "fecha": "2026-03-27",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Publicación anual. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "pub-06",
+  "tema": "Seguridad ciudadana",
+  "tipo": "publicacion",
+  "titulo": "Victimización en el Perú (2024)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/6761498-victimizacion-en-el-peru-2024",
+  "fecha": "2025-05-13",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Publicación anual. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-06",
+  "tema": "Servicios básicos",
+  "tipo": "boletin",
+  "titulo": "Acceso a servicios básicos N°2 (jul 2025–jun 2026)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8546395-acceso-a-los-servicios-basicos-en-el-peru-ano-movil-julio-2025-junio-2026",
+  "fecha": "2026-09-01",
+  "periodo": "jul 2025–jun 2026",
+  "imagen": "",
+  "descripcion": "Año móvil. gob.pe / INEI.",
+  "agregado_por": "inei-2025-2026",
+  "agregado_en": "2026-09-15",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "bol-09",
+  "tema": "Servicios básicos",
+  "tipo": "boletin",
+  "titulo": "Acceso a servicios básicos N°1 (abr 2025–mar 2026)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8495410-acceso-a-los-servicios-basicos-en-el-peru-ano-movil-abril-2025-marzo-2026",
+  "fecha": "2026-08-19",
+  "periodo": "abr 2025–mar 2026",
+  "imagen": "",
+  "descripcion": "Informe técnico. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "pub-02",
+  "tema": "Servicios básicos",
+  "tipo": "publicacion",
+  "titulo": "Acceso a los servicios básicos en el Perú (2025)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8107295-acceso-a-los-servicios-basicos-en-el-peru-2025",
+  "fecha": "2026-05-08",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Publicación anual. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "pub-05",
+  "tema": "Servicios básicos",
+  "tipo": "publicacion",
+  "titulo": "Acceso a los servicios básicos en el Perú (2024)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/6847826-acceso-a-los-servicios-basicos-en-el-peru-2024",
+  "fecha": "2025-06-03",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Publicación anual. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "pub-01",
+  "tema": "General",
+  "tipo": "publicacion",
+  "titulo": "Encuesta Nacional de Programas Presupuestales (2025)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8370672-encuesta-nacional-de-programas-presupuestales-2025",
+  "fecha": "2026-07-13",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Publicación anual de resultados. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "pub-04",
+  "tema": "General",
+  "tipo": "publicacion",
+  "titulo": "Encuesta Nacional de Programas Presupuestales (2024)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/6918505-encuesta-nacional-de-programas-presupuestales-2024",
+  "fecha": "2025-06-30",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Publicación anual de resultados. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "mic-01",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Indicadores de resultados de los PP 2025 (ZIP)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DocumentosZIP/2025-18/26_Indicadores_de_resultados_de_los_Programas_Presupuestales2025.zip",
+  "fecha": "2025",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "18 programas presupuestales, 102 indicadores.",
+  "agregado_por": "inei-2025-2026",
+  "agregado_en": "2026-09-15",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-12",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Cuestionario ENAPRES.01A (Urbano) (2025)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-18/02_Cuestionario01A_Urbano.pdf",
+  "fecha": "2025",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Cuestionario urbano ENAPRES.01A. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-13",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Cuestionario ENAPRES.01B (Rural) (2025)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-18/03_Cuestionario01B_Rural.pdf",
+  "fecha": "2025",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Cuestionario rural ENAPRES.01B. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-14",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Ficha técnica ENAPRES (2025)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-18/01_Ficha_Tecnica_2025.pdf",
+  "fecha": "2025",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Ficha técnica, muestra y capítulos. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-15",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Manual del encuestador urbano (2025)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-18/21_Manual_Encuestador_Urbano.pdf",
+  "fecha": "2025",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Manual del encuestador urbano. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-16",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Manual del encuestador rural (2025)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-18/22_Manual_Encuestador_Rural.pdf",
+  "fecha": "2025",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Manual del encuestador rural. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-18",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Ficha técnica ENAPRES (2024)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2024-18/01_Ficha_Tecnica_2024.pdf",
+  "fecha": "2024",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Ficha técnica ENAPRES 2024. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "bol-10",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°9 (may–oct 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/9076987/7454444-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-mayo-octubre-2025.pdf?v=1766765062",
+  "fecha": "2025-11-28",
+  "periodo": "may–oct 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-12",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°7 (mar–ago 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/8812846/7278873-informe-tecnico-estadisticas-de-seguridad-ciudadana-mar-agos-2025%282%29.pdf?v=1766765739",
+  "fecha": "2025-10-10",
+  "periodo": "mar–ago 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-13",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°6 (feb–jul 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/8592190/7109846-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-febrero-julio-2025.pdf?v=1756908363",
+  "fecha": "2025-09-02",
+  "periodo": "feb–jul 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-14",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°5 (ene–jun 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/8432133/7002858-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-enero-junio-2025.pdf?v=1754004466",
+  "fecha": "2025-07-31",
+  "periodo": "ene–jun 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-15",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°4 (dic–may 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/8281935/6909171-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-diciembre-2024-mayo-2025.pdf?v=1751034882",
+  "fecha": "2025-06-26",
+  "periodo": "dic–may 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-16",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°3 (nov–abr 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/8233309/6876697-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-noviembre-2024-abril-2025.pdf?v=1750274369",
+  "fecha": "2025-06-13",
+  "periodo": "nov–abr 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-17",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°2 (oct–mar 2025)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/8233312/6876699-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-octubre-2024-marzo-2025.pdf?v=1750274490",
+  "fecha": "2025-05-30",
+  "periodo": "oct–mar 2025",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-18",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°1 (jul–dic 2024)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/7847515/6616732-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-julio-diciembre-2024.pdf?v=1743199425",
+  "fecha": "2025-03-28",
+  "periodo": "jul–dic 2024",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-19",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°6 (may–oct 2024)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/7309303/6244024-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-mayo-octubre-2024.pdf?v=1732935789",
+  "fecha": "2024-11-29",
+  "periodo": "may–oct 2024",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-21",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°5 (mar–ago 2024)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/7010771/6039669-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-marzo-agosto-2024.pdf?v=1727479531",
+  "fecha": "2024-09-27",
+  "periodo": "mar–ago 2024",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-22",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°4 (ene–jun 2024)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/6824753/5905955-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-enero-junio-2024.pdf?v=1724358052",
+  "fecha": "2024-08-20",
+  "periodo": "ene–jun 2024",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "pub-07",
+  "tema": "Servicios básicos",
+  "tipo": "publicacion",
+  "titulo": "Acceso a los servicios básicos en el Perú (2023)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/5857246-acceso-a-los-servicios-basicos-en-el-peru-2023",
+  "fecha": "2024-08-09",
+  "periodo": "2023",
+  "imagen": "",
+  "descripcion": "Publicación anual. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "pub-08",
+  "tema": "Servicios básicos",
+  "tipo": "publicacion",
+  "titulo": "Acceso a los servicios básicos en el Perú (2021)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/3570539-acceso-a-los-servicios-basicos-en-el-peru-2021",
+  "fecha": "2022-10-04",
+  "periodo": "2021",
+  "imagen": "",
+  "descripcion": "Publicación anual. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "pub-09",
+  "tema": "Seguridad ciudadana",
+  "tipo": "publicacion",
+  "titulo": "Victimización en el Perú (2015–2023)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/5695370-victimizacion-en-el-peru-2015-2023",
+  "fecha": "2024-06-26",
+  "periodo": "2015–2023",
+  "imagen": "",
+  "descripcion": "Publicación. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "pub-11",
+  "tema": "Seguridad ciudadana",
+  "tipo": "publicacion",
+  "titulo": "Victimización en el Perú (2015–2022)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/4469510-victimizacion-en-el-peru-2015-2022",
+  "fecha": "2023-07-26",
+  "periodo": "2015–2022",
+  "imagen": "",
+  "descripcion": "Publicación. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "pub-12",
+  "tema": "Seguridad ciudadana",
+  "tipo": "publicacion",
+  "titulo": "Victimización en el Perú (2015–2021)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/3211072-victimizacion-en-el-peru-2015-2021",
+  "fecha": "2022-07-02",
+  "periodo": "2015–2021",
+  "imagen": "",
+  "descripcion": "Publicación. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "pub-13",
+  "tema": "Seguridad ciudadana",
+  "tipo": "publicacion",
+  "titulo": "Victimización en el Perú (2010–2020)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/3291493-victimizacion-en-el-peru-2010-2020",
+  "fecha": "2021-09-29",
+  "periodo": "2010–2020",
+  "imagen": "",
+  "descripcion": "Publicación. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "pub-14",
+  "tema": "General",
+  "tipo": "publicacion",
+  "titulo": "Encuesta Nacional de Programas Presupuestales (2011–2023)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/5857569-encuesta-nacional-de-programas-presupuestales-2011-2023",
+  "fecha": "2024-08-09",
+  "periodo": "2011–2023",
+  "imagen": "",
+  "descripcion": "Publicación de resultados. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "pub-15",
+  "tema": "General",
+  "tipo": "publicacion",
+  "titulo": "Encuesta Nacional de Programas Presupuestales (2011–2022)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/5731670-encuesta-nacional-de-programas-presupuestales-2011-2022",
+  "fecha": "2024-05-29",
+  "periodo": "2011–2022",
+  "imagen": "",
+  "descripcion": "Publicación de resultados. gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ]
+ },
+ {
+  "id": "mic-20",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Ficha técnica ENAPRES (2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/3530295/3364568-ficha-tecnica-2026.pdf?v=1770841796",
+  "fecha": "2026-02-11",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Ficha técnica ENAPRES 2026. PDF gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-21",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Cuestionario ENAPRES.01A (Urbano) (2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/9432798/3364568-cuestionario-enapres-01a-urbano.pdf?v=1770841797",
+  "fecha": "2026-02-11",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Cuestionario urbano ENAPRES.01A. PDF gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-22",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Cuestionario ENAPRES.01B (Rural) (2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/9432799/3364568-cuestionario-enapres-01b-rural%282%29.pdf?v=1773676958",
+  "fecha": "2026-02-11",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Cuestionario rural ENAPRES.01B. PDF gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-24",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Cuestionario ENAPRES.01A (Urbano) (2024)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2024-18/02_Cuestionario_01A.pdf",
+  "fecha": "2024",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Cuestionario urbano ENAPRES.01A. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "mic-25",
+  "tema": "General",
+  "tipo": "microdato",
+  "titulo": "Cuestionario ENAPRES.01B (Rural) (2024)",
+  "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2024-18/03_Cuestionario_01B.pdf",
+  "fecha": "2024",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Cuestionario rural ENAPRES.01B. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "General"
+  ]
+ },
+ {
+  "id": "bol-23",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°3 (nov–abr 2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/10231062/8315625-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-noviembre-2025-abril-2026%282%29.pdf?v=1782922985",
+  "fecha": "2026-06-30",
+  "periodo": "nov–abr 2026",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-24",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°2 (set–feb 2024)",
+  "url": "https://m.inei.gob.pe/media/MenuRecursivo/boletines/boletin_seguridad_set23_feb24.pdf",
+  "fecha": "2024-05-06",
+  "periodo": "set–feb 2024",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "id": "bol-25",
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°1 (jul–dic 2023)",
+  "url": "https://m.inei.gob.pe/media/MenuRecursivo/boletines/seguridad-ciudadana-julio-diciembre-2023.pdf",
+  "fecha": "2024-02-13",
+  "periodo": "jul–dic 2023",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-09-17",
+  "temas": [
+   "Seguridad ciudadana"
+  ]
+ },
+ {
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°5 (abr–set 2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/10926674/8801572-informe-tecnico-estadisticas-de-seguridad-ciudadana-del-semestre-movil-abril-setiembre-2026.pdf?v=1794016499",
+  "fecha": "2026-11-06",
+  "periodo": "abr–set 2026",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-11",
+  "temas": [
+   "Seguridad ciudadana"
+  ],
+  "id": "bol-26"
+ },
+ {
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°3 (nov–abr 2024)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/6429352/5627192-03-informe-tecnico-estadisticas-de-seguridad-ciudadana-nov-2023-abril-2024.pdf?v=1717205267",
+  "fecha": "2024-05-31",
+  "periodo": "nov–abr 2024",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-11",
+  "temas": [
+   "Seguridad ciudadana"
+  ],
+  "id": "bol-27"
+ },
+ {
+  "tema": "Servicios básicos",
+  "tipo": "boletin",
+  "titulo": "Acceso a servicios básicos N°3 (set 2025–ago 2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/10922530/8799009-acceso-a-los-servicios-basicos-en-el-peru-ano-movil-setiembre-2025-agosto-2026.pdf?v=1793983225",
+  "fecha": "2026-11-06",
+  "periodo": "set 2025–ago 2026",
+  "imagen": "",
+  "descripcion": "Boletín año móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-11",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ],
+  "id": "bol-28"
+ },
+ {
+  "tema": "General",
+  "tipo": "publicacion",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Indicadores de resultados de los PP (ENAPRES). gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-11",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ],
+  "titulo": "Evolución de los Indicadores de Programas Presupuestales (2016–2025)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8588154-peru-evolucion-de-los-indicadores-de-programas-presupuestales-2016-2025",
+  "fecha": "2026-09-08",
+  "id": "pub-16"
+ },
+ {
+  "tema": "General",
+  "tipo": "publicacion",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Indicadores de resultados de los PP (ENAPRES). gob.pe / INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-11",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ],
+  "titulo": "Evolución de los Indicadores de Programas Presupuestales (2015–2024)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/6969598-peru-evolucion-de-los-indicadores-de-programas-presupuestales-2015-2024",
+  "fecha": "2025-07-17",
+  "id": "pub-17"
+ },
+ {
+  "tema": "General",
+  "tipo": "publicacion",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Indicadores de resultados de los PP (ENAPRES). gob.pe / INEI.",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ],
+  "titulo": "Evolución de los Indicadores de Programas Presupuestales (2014–2023)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/5847460-peru-evolucion-de-los-indicadores-de-programas-presupuestales-2014-2023",
+  "fecha": "2024-08-05",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-16",
+  "id": "pub-18"
+ },
+ {
+  "tema": "General",
+  "tipo": "publicacion",
+  "periodo": "",
+  "imagen": "",
+  "descripcion": "Indicadores de resultados de los PP (ENAPRES). gob.pe / INEI.",
+  "temas": [
+   "General",
+   "Seguridad vial",
+   "Dengue",
+   "Rabia canina",
+   "Uso de videojuegos",
+   "Libros digitales",
+   "Visita a museos",
+   "Electrificación"
+  ],
+  "titulo": "Evolución de los Indicadores de Programas Presupuestales (2013–2022)",
+  "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/4853106-peru-evolucion-de-los-indicadores-de-programas-presupuestales-2013-2022",
+  "fecha": "2023-11-16",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-16",
+  "id": "pub-19"
+ }
+]

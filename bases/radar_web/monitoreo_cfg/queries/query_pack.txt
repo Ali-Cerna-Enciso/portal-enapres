@@ -1,0 +1,13 @@
+# Búsqueda ENAPRES. Google News RSS usa when:1y; el corpus guarda por fecha de publicación.
+# Redes, prensa y ministerios (site:...) van en fuentes/medios.txt vía medios_fetch.py;
+# aquí solo las consultas generales y gob.pe/INEI, para no repetir pedidos.
+#ENAPRES
+#ENAPRES INEI
+ENAPRES
+ENAPRES INEI
+"Encuesta Nacional de Programas Presupuestales"
+site:gob.pe/institucion/inei ENAPRES
+site:inei.gob.pe ENAPRES
+site:gob.pe ENAPRES
+site:gob.pe "Encuesta Nacional de Programas Presupuestales"
+ENAPRES 2026

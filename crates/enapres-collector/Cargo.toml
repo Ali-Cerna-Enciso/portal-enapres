@@ -1,0 +1,16 @@
+[package]
+name = "enapres-collector"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+csv = "1"
+enapres-domain = { path = "../enapres-domain" }
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+quick-xml = "0.37"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "gzip"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+url = "2"

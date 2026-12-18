@@ -1,0 +1,9 @@
+/target/
+/web/data/
+/dist_releases/
+/bases/radar_web/archivo/
+/bases/radar_web/noticias/
+/bases/radar_web/menciones.json
+/bases/radar_web/catalogo_pendientes.json
+*.tmp
+.DS_Store
